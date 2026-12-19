@@ -1,0 +1,35 @@
+[eye/stgcn] train windows 18069 per class [12738, 967, 518, 2079, 500, 125, 149, 993, 0], val videos 2002 (296 fall), 26232 stride-1 windows
+  ep  1 loss 2.927 val win-acc 0.534 | VAL video F1 0.736 (TP 188 FN 108 FP 27, ADL FP 0.02) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  2 loss 2.496 val win-acc 0.670 | VAL video F1 0.796 (TP 219 FN 77 FP 35, ADL FP 0.02) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  3 loss 2.075 val win-acc 0.758 | VAL video F1 0.780 (TP 209 FN 87 FP 31, ADL FP 0.02) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  4 loss 1.903 val win-acc 0.777 | VAL video F1 0.804 (TP 217 FN 79 FP 27, ADL FP 0.02) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  5 loss 1.843 val win-acc 0.690 | VAL video F1 0.807 (TP 221 FN 75 FP 31, ADL FP 0.02) {'thr_fall': 0.7, 'k': 1, 'confirm': None}
+  ep  6 loss 1.802 val win-acc 0.825 | VAL video F1 0.815 (TP 236 FN 60 FP 47, ADL FP 0.03) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep  7 loss 1.778 val win-acc 0.881 | VAL video F1 0.822 (TP 228 FN 68 FP 31, ADL FP 0.02) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep  8 loss 1.748 val win-acc 0.831 | VAL video F1 0.811 (TP 227 FN 69 FP 37, ADL FP 0.02) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep  9 loss 1.726 val win-acc 0.816 | VAL video F1 0.770 (TP 229 FN 67 FP 70, ADL FP 0.04) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 10 loss 1.711 val win-acc 0.875 | VAL video F1 0.823 (TP 226 FN 70 FP 27, ADL FP 0.02) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 11 loss 1.693 val win-acc 0.795 | VAL video F1 0.789 (TP 237 FN 59 FP 68, ADL FP 0.04) {'thr_fall': 0.8, 'k': 1, 'confirm': None}
+  ep 12 loss 1.671 val win-acc 0.861 | VAL video F1 0.802 (TP 219 FN 77 FP 31, ADL FP 0.02) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 13 loss 1.657 val win-acc 0.889 | VAL video F1 0.818 (TP 227 FN 69 FP 32, ADL FP 0.02) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 14 loss 1.644 val win-acc 0.823 | VAL video F1 0.784 (TP 209 FN 87 FP 28, ADL FP 0.02) {'thr_fall': 0.8, 'k': 1, 'confirm': None}
+  ep 15 loss 1.624 val win-acc 0.875 | VAL video F1 0.825 (TP 229 FN 67 FP 30, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 16 loss 1.610 val win-acc 0.877 | VAL video F1 0.818 (TP 222 FN 74 FP 25, ADL FP 0.01) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 17 loss 1.607 val win-acc 0.881 | VAL video F1 0.795 (TP 215 FN 81 FP 30, ADL FP 0.02) {'thr_fall': 0.7, 'k': 1, 'confirm': None}
+  ep 18 loss 1.590 val win-acc 0.886 | VAL video F1 0.842 (TP 234 FN 62 FP 26, ADL FP 0.01) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 19 loss 1.598 val win-acc 0.866 | VAL video F1 0.790 (TP 211 FN 85 FP 27, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 20 loss 1.575 val win-acc 0.878 | VAL video F1 0.831 (TP 229 FN 67 FP 26, ADL FP 0.01) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 21 loss 1.574 val win-acc 0.887 | VAL video F1 0.793 (TP 216 FN 80 FP 33, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 22 loss 1.552 val win-acc 0.874 | VAL video F1 0.847 (TP 232 FN 64 FP 20, ADL FP 0.01) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 23 loss 1.554 val win-acc 0.896 | VAL video F1 0.826 (TP 231 FN 65 FP 32, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 24 loss 1.533 val win-acc 0.887 | VAL video F1 0.846 (TP 230 FN 66 FP 18, ADL FP 0.01) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 25 loss 1.537 val win-acc 0.878 | VAL video F1 0.838 (TP 235 FN 61 FP 30, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 26 loss 1.525 val win-acc 0.892 | VAL video F1 0.846 (TP 230 FN 66 FP 18, ADL FP 0.01) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 27 loss 1.513 val win-acc 0.895 | VAL video F1 0.827 (TP 224 FN 72 FP 22, ADL FP 0.01) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 28 loss 1.501 val win-acc 0.897 | VAL video F1 0.844 (TP 233 FN 63 FP 23, ADL FP 0.01) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 29 loss 1.500 val win-acc 0.901 | VAL video F1 0.847 (TP 241 FN 55 FP 32, ADL FP 0.02) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 30 loss 1.496 val win-acc 0.896 | VAL video F1 0.845 (TP 237 FN 59 FP 28, ADL FP 0.02) {'thr_fall': 0.5, 'k': 1, 'confirm': None}
+  ep 31 loss 1.486 val win-acc 0.902 | VAL video F1 0.844 (TP 232 FN 64 FP 22, ADL FP 0.01) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  ep 32 loss 1.478 val win-acc 0.900 | VAL video F1 0.838 (TP 227 FN 69 FP 19, ADL FP 0.01) {'thr_fall': 0.6, 'k': 1, 'confirm': None}
+  early stop
+[eye/stgcn] best epoch 22: VAL {'videos': 2002, 'falls': 296, 'adl': 1706, 'TP': 232, 'FN': 64, 'FP': 20, 'precision': 0.921, 'recall': 0.784, 'f1': 0.847, 'adl_fp_rate': 0.012, 'mean_delay_s': 0.42} sm={'thr_fall': 0.5, 'k': 1, 'confirm': None}

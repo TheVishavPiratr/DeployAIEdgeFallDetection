@@ -1,0 +1,3 @@
+model,eval_set,videos,falls,adl,TP,FN,FP,precision,recall,f1,adl_fp_rate,mean_delay_s,rule
+app1_alone,urfd,23,10,13,10,0,3,0.769,1.0,0.87,0.231,0.52,"{""veto_thr"": 0.0, ""win_s"": 2.0, ""solo_thr"": null}"
+app1+app3eye_fused,urfd,23,10,13,10,0,4,0.714,1.0,0.833,0.308,0.52,"{""veto_thr"": 0.0, ""win_s"": 2.0, ""solo_thr"": 0.8}"

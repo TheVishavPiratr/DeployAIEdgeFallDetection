@@ -1,0 +1,31 @@
+[high/gru] train windows 22007 per class [12785, 1982, 2390, 831, 1703, 15, 129, 2172, 0], val videos 80 (65 fall), 23741 stride-1 windows
+  ep  1 loss 3.100 val win-acc 0.032 | VAL video F1 0.000 (TP 0 FN 65 FP 0, ADL FP 0.00) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  2 loss 3.004 val win-acc 0.239 | VAL video F1 0.000 (TP 0 FN 65 FP 0, ADL FP 0.00) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  3 loss 2.891 val win-acc 0.493 | VAL video F1 0.275 (TP 11 FN 54 FP 4, ADL FP 0.07) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  4 loss 2.652 val win-acc 0.583 | VAL video F1 0.505 (TP 23 FN 42 FP 3, ADL FP 0.07) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  5 loss 2.507 val win-acc 0.605 | VAL video F1 0.679 (TP 36 FN 29 FP 5, ADL FP 0.13) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  6 loss 2.428 val win-acc 0.626 | VAL video F1 0.771 (TP 42 FN 23 FP 2, ADL FP 0.07) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  7 loss 2.359 val win-acc 0.639 | VAL video F1 0.779 (TP 44 FN 21 FP 4, ADL FP 0.07) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  8 loss 2.321 val win-acc 0.602 | VAL video F1 0.850 (TP 51 FN 14 FP 4, ADL FP 0.13) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep  9 loss 2.277 val win-acc 0.677 | VAL video F1 0.875 (TP 56 FN 9 FP 7, ADL FP 0.33) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 10 loss 2.248 val win-acc 0.620 | VAL video F1 0.871 (TP 54 FN 11 FP 5, ADL FP 0.13) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 11 loss 2.208 val win-acc 0.663 | VAL video F1 0.866 (TP 55 FN 10 FP 7, ADL FP 0.27) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 12 loss 2.178 val win-acc 0.645 | VAL video F1 0.894 (TP 59 FN 6 FP 8, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 13 loss 2.167 val win-acc 0.630 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 14 loss 2.141 val win-acc 0.650 | VAL video F1 0.910 (TP 61 FN 4 FP 8, ADL FP 0.47) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 15 loss 2.105 val win-acc 0.673 | VAL video F1 0.922 (TP 59 FN 6 FP 4, ADL FP 0.27) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 16 loss 2.087 val win-acc 0.681 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 17 loss 2.067 val win-acc 0.670 | VAL video F1 0.925 (TP 62 FN 3 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 18 loss 2.056 val win-acc 0.686 | VAL video F1 0.940 (TP 63 FN 2 FP 6, ADL FP 0.40) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 19 loss 2.034 val win-acc 0.627 | VAL video F1 0.925 (TP 62 FN 3 FP 7, ADL FP 0.47) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 20 loss 2.021 val win-acc 0.661 | VAL video F1 0.910 (TP 61 FN 4 FP 8, ADL FP 0.47) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 21 loss 2.006 val win-acc 0.608 | VAL video F1 0.919 (TP 62 FN 3 FP 8, ADL FP 0.47) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 22 loss 1.988 val win-acc 0.636 | VAL video F1 0.924 (TP 61 FN 4 FP 6, ADL FP 0.33) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 23 loss 1.980 val win-acc 0.649 | VAL video F1 0.879 (TP 58 FN 7 FP 9, ADL FP 0.40) {'thr_fall': 0.4, 'k': 1, 'confirm': None}
+  ep 24 loss 1.967 val win-acc 0.637 | VAL video F1 0.902 (TP 60 FN 5 FP 8, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 25 loss 1.951 val win-acc 0.639 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 26 loss 1.937 val win-acc 0.620 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 27 loss 1.922 val win-acc 0.632 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.40) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  ep 28 loss 1.922 val win-acc 0.630 | VAL video F1 0.917 (TP 61 FN 4 FP 7, ADL FP 0.47) {'thr_fall': 0.3, 'k': 1, 'confirm': None}
+  early stop
+[high/gru] best epoch 18: VAL {'videos': 80, 'falls': 65, 'adl': 15, 'TP': 63, 'FN': 2, 'FP': 6, 'precision': 0.913, 'recall': 0.969, 'f1': 0.94, 'adl_fp_rate': 0.4, 'mean_delay_s': 3.04} sm={'thr_fall': 0.4, 'k': 1, 'confirm': None}

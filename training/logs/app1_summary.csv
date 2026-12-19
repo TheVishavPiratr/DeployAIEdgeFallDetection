@@ -1,0 +1,7 @@
+model,eval_set,videos,falls,adl,TP,FN,FP,precision,recall,f1,adl_fp_rate,mean_delay_s,rules,fps,latency_ms,peak_gpu_mb
+hf,le2i_test,26,19,7,17,2,2,0.895,0.895,0.895,0.286,0.48,"{""mode"": ""or"", ""c_min"": 0.7, ""ar_thr"": 1.2, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",128.1,7.81,49.5
+hf,urfd,70,30,40,30,0,14,0.682,1.0,0.811,0.35,0.6,"{""mode"": ""or"", ""c_min"": 0.7, ""ar_thr"": 1.2, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",128.1,7.81,49.5
+hf,all_test,96,49,47,47,2,16,0.746,0.959,0.839,0.34,0.56,"{""mode"": ""or"", ""c_min"": 0.7, ""ar_thr"": 1.2, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",128.1,7.81,49.5
+ft,le2i_test,26,19,7,16,3,10,0.615,0.842,0.711,1.0,0.3,"{""mode"": ""det"", ""c_min"": 0.3, ""ar_thr"": 1.0, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",130.5,7.66,49.5
+ft,urfd,70,30,40,13,17,33,0.283,0.433,0.342,0.8,0.27,"{""mode"": ""det"", ""c_min"": 0.3, ""ar_thr"": 1.0, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",130.5,7.66,49.5
+ft,all_test,96,49,47,29,20,43,0.403,0.592,0.479,0.83,0.29,"{""mode"": ""det"", ""c_min"": 0.3, ""ar_thr"": 1.0, ""persist_s"": 0.1, ""drop_thr"": 0.0, ""max_gap_s"": 0.12}",130.5,7.66,49.5

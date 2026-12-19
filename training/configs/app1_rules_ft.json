@@ -1,0 +1,8 @@
+{
+  "mode": "det",
+  "c_min": 0.3,
+  "ar_thr": 1.0,
+  "persist_s": 0.1,
+  "drop_thr": 0.0,
+  "max_gap_s": 0.12
+}

@@ -1,0 +1,2 @@
+model,eval_set,videos,falls,adl,TP,FN,FP,precision,recall,f1,adl_fp_rate,mean_delay_s,sm
+app3_eye_gru_y26,urfd,23,10,13,4,6,4,0.5,0.4,0.444,0.308,0.82,"{""thr_fall"": 0.7, ""k"": 1, ""confirm"": null}"

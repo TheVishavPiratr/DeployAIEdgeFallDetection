@@ -1,0 +1,13 @@
+# Home Monitor on NVIDIA Jetson (AGX Orin, JetPack 6.x: Ubuntu 22.04, Python 3.10, CUDA 12.6).
+# Follow JETSON.md - order matters:
+#   1. torch + torchvision from NVIDIA's Jetson index (NOT from pypi.org - those have no CUDA on ARM)
+#   2. this file
+#   3. remove pip's opencv so JetPack's OpenCV (with GStreamer = hardware video decoding) is used
+
+ultralytics>=8.4
+lap>=0.5.12            # ByteTrack person tracking
+numpy>=1.23
+pyyaml>=6.0
+PySide6>=6.5           # the app; see JETSON.md if pip finds no wheel for your Ubuntu
+onnx>=1.15             # needed by the TensorRT export (tools/export_tensorrt.py)
+onnxslim

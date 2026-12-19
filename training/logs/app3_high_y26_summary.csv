@@ -1,0 +1,2 @@
+model,eval_set,videos,falls,adl,TP,FN,FP,precision,recall,f1,adl_fp_rate,mean_delay_s,sm
+app3_high_stgcn_y26,le2i,26,19,7,18,1,3,0.857,0.947,0.9,0.429,-0.03,"{""thr_fall"": 0.3, ""k"": 1, ""confirm"": null}"

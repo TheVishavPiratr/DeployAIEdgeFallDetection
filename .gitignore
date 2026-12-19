@@ -1,0 +1,36 @@
+# Python / IDE
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.mcp.json
+
+# Runtime data (alerts, face photos, camera config) - private, created by the app
+data/alerts.db
+data/alerts/
+data/people/
+data/monitor.json
+
+# Live recordings and benchmark score cache
+results/live/
+results/*/scores/
+
+# Third-party weights - download them, see README "Setup"
+models/pretrained/
+models/ultralytics__yolo11-pose/
+models/face/
+models/tensorrt_orin/
+models/trained/_backup_*/
+*.engine
+*.onnx
+
+# Datasets
+datasets_completed/
+
+# Training workspace outputs (scripts write here relative to training/)
+training/data/
+training/runs/
+training/models/
+training/results/
+training/.env
+training/configs/cctv_cameras.json

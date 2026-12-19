@@ -1,0 +1,7 @@
+{
+  "fps": 25.0,
+  "score": "argmax_fall",
+  "thr": 0.5,
+  "k": 1,
+  "note": "original repo rule (no tuning); val-F1-tuned low thresholds overfit -> 75-88% URFD false alarms"
+}

@@ -1,0 +1,8 @@
+{
+  "mode": "or",
+  "c_min": 0.7,
+  "ar_thr": 1.2,
+  "persist_s": 0.1,
+  "drop_thr": 0.0,
+  "max_gap_s": 0.12
+}

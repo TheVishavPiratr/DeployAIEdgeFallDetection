@@ -1,0 +1,33 @@
+# Fall detection: Windows, Python 3.13, NVIDIA GPU (CUDA 12.6 build of PyTorch)
+# Needs an NVIDIA driver that supports CUDA >= 12.6 (check the top-right of `nvidia-smi`).
+# Install:  pip install -r requirements.txt
+# Check:    python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+#           -> should print 2.14.1+cu126 True
+# If torch fails to load c10.dll, install the MSVC runtime:
+#           https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# --- deep learning (CUDA) ---
+torch==2.14.1+cu126
+torchvision==0.29.1+cu126   # the torchvision release that matches torch 2.14.1
+ultralytics>=8.4
+
+# --- vision / data ---
+# opencv-python 5.1.0.95 segfaults decoding AVI/MP4 frames on Windows; stay on 4.12
+opencv-python==4.12.0.88
+numpy>=2.2
+pandas>=2.2
+scikit-learn>=1.5
+pillow>=11
+
+# --- utilities ---
+pyyaml>=6.0
+huggingface_hub>=0.26
+nvidia-ml-py>=12        # GPU stats in the GUIs (import pynvml)
+PySide6>=6.8            # dashboard: fall_detection_qt.py, monitor_app.py
+lap>=0.5.12             # ByteTrack person tracking (monitor_app.py)
+
+# --- optional: only for datasets_completed/omnifall/raw builder scripts ---
+# datasets
+# h5py

@@ -1,0 +1,6 @@
+model,eval_set,videos,falls,adl,TP,FN,FP,precision,recall,f1,adl_fp_rate,mean_delay_s,val_f1,params
+app2b_stgcn,le2i_test,26,19,7,19,0,3,0.864,1.0,0.927,0.429,-0.06,0.878,"{""thr"": 0.5, ""k"": 1}"
+app2b_stgcn,urfd,70,30,40,20,10,26,0.435,0.667,0.526,0.65,0.74,0.878,"{""thr"": 0.5, ""k"": 1}"
+app2b_stgcn,all_test,96,49,47,39,10,29,0.574,0.796,0.667,0.617,0.35,0.878,"{""thr"": 0.5, ""k"": 1}"
+app3_high_gru,le2i,26,19,7,19,0,3,0.864,1.0,0.927,0.429,-0.0,0.94,"{""thr_fall"": 0.4, ""k"": 1, ""confirm"": null}"
+app3_eye_gru,urfd,70,30,40,20,10,16,0.556,0.667,0.606,0.4,0.77,0.845,"{""thr_fall"": 0.5, ""k"": 1, ""confirm"": null}"
